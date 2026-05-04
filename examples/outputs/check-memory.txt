@@ -1,0 +1,12 @@
+Memory usage report
+Threshold: 85%
+
+Total:        15992 MB
+Used:         8930 MB
+Free:         1240 MB
+Shared:       210 MB
+Buff/Cache:   5822 MB
+Available:    6120 MB
+Used percent: 55%
+
+[OK] Memory usage is below 85%

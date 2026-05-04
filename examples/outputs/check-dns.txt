@@ -1,0 +1,10 @@
+DNS resolution report
+
+Domain:      example.com
+Record type: A
+
+Resolver: dig
+
+93.184.216.34
+
+[OK] DNS resolution succeeded

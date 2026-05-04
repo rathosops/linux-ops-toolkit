@@ -1,0 +1,9 @@
+SSL certificate report
+
+Domain:          example.com
+Port:            443
+Expiration date: Jul 18 23:59:59 2026 GMT
+Days remaining:  74
+Warning days:    30
+
+[OK] Certificate is valid beyond warning threshold

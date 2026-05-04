@@ -1,0 +1,7 @@
+TCP port report
+
+Host:    localhost
+Port:    5432
+Timeout: 3s
+
+[OK] Port is open

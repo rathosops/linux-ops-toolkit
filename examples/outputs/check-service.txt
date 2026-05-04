@@ -1,0 +1,12 @@
+Service report
+
+Service:       nginx
+Active state:  active
+Enabled state: enabled
+
+Recent logs:
+May 04 09:00:01 server nginx[1123]: nginx started successfully
+May 04 09:10:15 server nginx[1123]: handled request GET /health 200
+May 04 09:12:48 server nginx[1123]: handled request GET /api/status 200
+
+[OK] Service is active

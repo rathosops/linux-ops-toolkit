@@ -1,0 +1,7 @@
+CPU load report
+
+CPU cores:       4
+Load average:    0.72 0.64 0.59
+Warning limit:   6.00
+
+[OK] 1-minute load average is below the configured limit

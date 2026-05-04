@@ -1,0 +1,9 @@
+HTTP status report
+
+URL:     https://example.com
+Timeout: 5s
+
+HTTP status:   200
+Response time: 0.215443s
+
+[OK] HTTP endpoint is healthy

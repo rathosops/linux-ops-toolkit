@@ -1,0 +1,21 @@
+# Normalize line endings for text files.
+* text=auto
+
+# Shell scripts must keep LF line endings on every platform.
+*.sh text eol=lf
+Makefile text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.conf text eol=lf
+
+# Keep common binary/archive formats untouched.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.tar binary
+*.gz binary
+*.tgz binary

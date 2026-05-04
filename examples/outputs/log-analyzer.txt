@@ -1,0 +1,16 @@
+Log analysis report
+
+File: examples/sample-log.log
+
+Critical/Fatal/Panic: 1
+Error/Failed:         5
+Warning/Warn:         4
+
+Top repeated lines:
+2 2026-05-04T09:01:12Z WARN cache miss rate above expected threshold service=api
+2 2026-05-04T09:06:11Z ERROR exception while processing order id=8231 message="timeout waiting for upstream"
+1 2026-05-04T09:10:00Z INFO request completed path=/health status=200 duration_ms=12
+1 2026-05-04T09:09:17Z WARN cache miss rate above expected threshold service=api
+1 2026-05-04T09:08:41Z INFO payment queue consumer restarted successfully
+
+[CRITICAL] Critical log patterns found

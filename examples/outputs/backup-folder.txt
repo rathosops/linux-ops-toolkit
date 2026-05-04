@@ -1,0 +1,8 @@
+Backup report
+
+Source:      examples/sample-app
+Destination: ./backups
+Archive:     ./backups/sample-app-20260504-091500.tar.gz
+Dry run:     true
+
+[OK] Dry run completed. No backup was created.

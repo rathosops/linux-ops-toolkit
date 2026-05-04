@@ -1,0 +1,9 @@
+Disk usage report
+Threshold: 80%
+
+Filesystem                     Use%     Size       Used       Avail      Mount
+/dev/sda1                      42%      50G        21G        29G        /
+/dev/sdb1                      76%      100G       76G        24G        /var
+/dev/sdc1                      91%      200G       182G       18G        /var/log
+
+[WARNING] One or more filesystems are above 80%

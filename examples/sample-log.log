@@ -1,0 +1,17 @@
+2026-05-04T09:00:01Z INFO application started version=1.4.2 env=production
+2026-05-04T09:00:04Z INFO database connection pool initialized size=10
+2026-05-04T09:01:12Z WARN cache miss rate above expected threshold service=api
+2026-05-04T09:01:12Z WARN cache miss rate above expected threshold service=api
+2026-05-04T09:02:31Z ERROR failed to connect to upstream service=payments retry=1
+2026-05-04T09:02:35Z ERROR failed to connect to upstream service=payments retry=2
+2026-05-04T09:02:39Z ERROR failed to connect to upstream service=payments retry=3
+2026-05-04T09:03:10Z INFO request completed path=/health status=200 duration_ms=14
+2026-05-04T09:04:55Z WARNING response time above threshold path=/checkout duration_ms=2200
+2026-05-04T09:05:03Z INFO request completed path=/products status=200 duration_ms=88
+2026-05-04T09:06:11Z ERROR exception while processing order id=8231 message="timeout waiting for upstream"
+2026-05-04T09:06:11Z ERROR exception while processing order id=8231 message="timeout waiting for upstream"
+2026-05-04T09:07:42Z CRITICAL payment queue consumer stopped unexpectedly
+2026-05-04T09:08:00Z INFO recovery job started service=payments
+2026-05-04T09:08:41Z INFO payment queue consumer restarted successfully
+2026-05-04T09:09:17Z WARN cache miss rate above expected threshold service=api
+2026-05-04T09:10:00Z INFO request completed path=/health status=200 duration_ms=12
